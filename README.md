@@ -30,5 +30,5 @@ An online store built with React and the Fake Store API.
 - responsive design
 
 ## Run locally
-npm install
-npm run dev
+- npm install
+- npm run dev
